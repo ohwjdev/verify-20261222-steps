@@ -64,6 +64,14 @@
                <p>Set the segmentation (P0002)</p>
             </changeDesc>
          </change>
+         <change n="4" isodate="2026-12-22">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the repeats and endings (P0003)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -145,7 +153,7 @@
                      </staff>
                   </measure>
                   <sb xml:id="sb-1-4" n="1"/>
-                  <measure xml:id="measure-4" n="4" facs="#zone-1-4">
+                  <measure xml:id="measure-4" n="4" left="rptstart" facs="#zone-1-4">
                      <staff xml:id="measure-4-staff-1" n="1">
                         <layer xml:id="measure-4-layer-1" n="1">
                            <mRest xml:id="measure-4-mRest-1"/>
